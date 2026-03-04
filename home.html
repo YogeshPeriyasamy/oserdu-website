@@ -21,20 +21,21 @@
         <section class="navSection">
           <div class="navItem active" id="navItem1" data-page="content-1">
             <img src="./assets/navImg1.svg" alt="" />
-            <p>How to test<br />for <i>ESR1</i>m</p>
+            <p>How to test for <i>ESR1</i>m</p>
           </div>
 
           <div class="navItem" id="navItem2" data-page="content-2">
             <img src="./assets/navImg3.svg" alt="" />
-            <p>Importance of<br /><i>ESR1</i>m detection</p>
+            <p>Importance of <i>ESR1</i>m detection</p>
           </div>
 
           <div class="navItem" id="navItem3" data-page="content-3">
             <img src="./assets/navImg2.svg" alt="" />
-            <p>Hear from<br />the Experts</p>
+            <p>Hear from the Experts</p>
           </div>
         </section>
         <section class="page active-page" id="content-1">
+          <div class="page1Wrapper">
           <div class="content-1-div">
             <p id="p1">In ER+/HER2- mBC,</p>
             <p id="p2">
@@ -43,6 +44,10 @@
               >
             </p>
             <div id="box1">
+              <div class="topborder">
+                <div class="empty1"></div>
+                <div class="empty2"></div>
+              </div>
               <div class="box1heading">
                 <div id="boxheading">
                   <p>
@@ -68,27 +73,31 @@
                 </div>
               </div>
               <h2>Recommendations for testing</h2>
-              <p class="p" style="margin-top: 17px">
+              <ul id="testForEsr1-1">
+              <li class="p" style="margin-top: 17px">
                 Use liquid biopsy to test for <i>ESR1</i> mutations at
                 progression on ET<sup><small>3,4</small></sup>
-              </p>
-              <p class="p" style="margin-top: 3.5px">
+              </li>
+              <li class="p" style="margin-top: 3.5px">
                 Blood-based ctDNA testing (via liquid biopsy) is considered the
                 preferred testing method <br />for acquired mutations due to
                 greater sensitivity<sup><small>3,5</small></sup>
-              </p>
-              <p class="p" style="margin-top: 3.5px">
+              </li>
+              </ul>
+              <ul id="testForEsr1-2">
+              <li class="p" style="margin-top: 3.5px">
                 Archival tissue samples are not recommended for detecting
                 <i>ESR1</i> mutations<sup><small>6</small></sup
                 ><br />– Due to their acquisition following 1L ET + CDK4/6i,
-                ESR1 mutations are rarely found in primary tumors<sup
+                <i>ESR1</i> mutations are rarely found in primary tumors<sup
                   ><small>1</small></sup
                 >
-              </p>
-              <p class="p" style="margin-top: 3.5px; margin-bottom: 18px">
+                </li>
+              <li class="p" style="margin-top: 3.5px; margin-bottom: 18px">
                 ctDNA can provide a real-time tumor biomarker profile through
                 liquid biopsy<sup><small>4,7</small></sup>
-              </p>
+              </li>
+              </ul>
             </div>
             <div id="box2">
               <div id="box2-div1">
@@ -101,10 +110,10 @@
                 <div id="box2-div1-p2">
                   <p>
                     NCCN Clinical Practice Guidelines in Oncology (NCCN
-                    Guidelines®) recommend evaluating ESR1 mutation status using
+                    Guidelines®) recommend evaluating <i>ESR1</i> mutation status using
                     next-generation sequencing or PCR, preferably with blood
                     samples. NCCN Guidelines does not recommend testing with
-                    primary archived tissue given the acquired nature of ESR1
+                    primary archived tissue given the acquired nature of <i>ESR1</i>
                     mutations<sup><small>8,9</small></sup>
                   </p>
                 </div>
@@ -122,11 +131,11 @@
           </div>
           <div class="box3">
             <p>
-              <b>References:</b> 1. Brett JO, Spring LM, Bardia A, Wander SA. ESR1
+              <b>References:</b> 1. Brett JO, Spring LM, Bardia A, Wander SA. <i>ESR1</i>
               mutation as an emerging clinical biomarker in metastatic hormone
               receptor-positive breast cancer. Breast Cancer Res. 2021;23(1):85.
               <b>2.</b> Zhang K, Hong R, Xu F, et al. Clinical value of
-              circulating ESR1 mutations for patients with metastatic breast
+              circulating <i>ESR1</i> mutations for patients with metastatic breast
               cancer: a meta-analysis. Cancer Manag Res. 2018;10:2573-2580.
               <b>3.</b> Burstein HJ, DeMichele A, Somerfield MR, et al.
               Biomarker Testing and Endocrine and Targeted Therapy in Metastatic
@@ -140,7 +149,7 @@
               Res. 2020;39(1):95. <b>5.</b> Dustin D, Gu G, Fuqua SAW.
               <i>ESR1</i> mutations in breast cancer. Cancer.
               2019;125(21):3714-3728. <b>6.</b> Spoerke JM, Gendreau S, Walter
-              K, et al. Heterogeneity and clinical significance of ESR1
+              K, et al. Heterogeneity and clinical significance of <i>ESR1</i>
               ER-positive metastatic breast cancer patients receiving
               fulvestrant. Nat Commun. 2016;7:11579. <b>7.</b> Lee N, Park MJ,
               Song W, et al. Currently applied molecular assays for identifying
@@ -157,6 +166,7 @@
               2023;21(6):594-608.
             </p>
           </div>
+          </div>
         </section>
         <section class="page" id="content-2">
           <div class="page2box1">
@@ -167,7 +177,7 @@
               </p>
               <img src="./assets/flow.png" alt="" id="flowdiag" />
               <p id="flow-p2">
-                ESR1m are drivers of disease and associated with poorer
+                <i>ESR1</i>m are drivers of disease and associated with poorer
                 outcomes<sup><small>2</small></sup>
               </p>
             </div>
@@ -191,13 +201,12 @@
             <img src="./assets/page2box2img.png" alt="" />
             <p id="p2box2-p3">
               Adapted with permission from Brett JO, Spring LM, Bardia A, Wander
-              SA. ESR1 mutation as an emerging clinical biomarker in metastatic
+              SA. <i>ESR1</i> mutation as an emerging clinical biomarker in metastatic
               hormone receptor-positive breast cancer. <br />Breast Cancer Res.
-              2021;23(1):85.<br /><sup><small>*</small></sup
+              2021;23(1):85.<br /><sup>*</sup
               >Specifically refers to tamoxifen from this analysis.
             </p>
             <div class="p2box2-p4box">
-              <!-- <span class="dot"></span> -->
               <ul id="p2box2-p4">
                 <li>
                   <i>ESR1</i> mutations stabilize the active conformation in the
@@ -210,15 +219,15 @@
             </div>
             <div class="info">
               <p>
-                ESR1 mutations are a biomarker for resistance to ET, such as AI
+                <i>ESR1</i> mutations are a biomarker for resistance to ET, such as AI
                 and fulvestrant<sup><small>3</small></sup>
               </p>
             </div>
-            <p id="p2box2-p5"><b>Abbreviations:</b> AI, aromatase inhibitor; AKT, protein kinase B; ER+, estrogen receptor-positive; ESR1, estrogen receptor 1; ESR1m, estrogen receptor 1 mutation; ET, endocrine therapy; HER2-, human epidermal growth factor receptor 2-negative; mBC, metastatic breast cancer; PIK3CA, phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha; PTEN, phosphatase and tensin homolog; SERDs, selective estrogen receptor degraders; SERMs, selective estrogen receptor modulators.</p>
+            <p id="p2box2-p5"><b>Abbreviations:</b> AI, aromatase inhibitor; AKT, protein kinase B; ER+, estrogen receptor-positive; <i>ESR1</i>, estrogen receptor 1; <i>ESR1</i>m, estrogen receptor 1 mutation; ET, endocrine therapy; HER2-, human epidermal growth factor receptor 2-negative; mBC, metastatic breast cancer; PIK3CA, phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha; PTEN, phosphatase and tensin homolog; SERDs, selective estrogen receptor degraders; SERMs, selective estrogen receptor modulators.</p>
           </div>
           <div class="box3" id="page2box3">
             <p id="p2box3-p1">
-              <b>References: 1.</b> Dustin D, Gu G, Fuqua SAW. ESR1 mutations in breast cancer. Cancer. 2019;125(21):3714-3728. <b>2.</b> Zhang K, Hong R, Xu F, et al. Clinical value of circulating <i>ESR1</i> mutations for patients with metastatic breast cancer: a meta-analysis. Cancer Manag Res. 2018;10:2573-2580. <b>3.</b> Brett JO, Spring LM, Bardia A, Wander SA. <i>ESR1</i> mutation as an emerging clinical biomarker in metastatic hormone receptor-positive breast cancer. Breast Cancer Res. 2021;23(1):85. <b>4.</b> Mankoo PK, Sukumar S, Karchin R. PIK3CA somatic mutations in breast cancer: mechanistic insights from Langevin dynamics simulations. Proteins. 2009;75(2):499-508. <b>5.</b> Casaubon JT, Kashyap S, Regan JP. BRCA1 and BRCA2 Mutations. In: StatPearls. Treasure Island (FL): StatPearls Publishing; 2023. <b>6.</b> Arthur LM, Turnbull AK, Renshaw L, et al. Changes in PIK3CA mutation status are not associated with recurrence, metastatic disease or progression in endocrine-treated breast cancer. Breast Cancer Res Treat. 2014;147(1):211-219. <b>7.</b> Turner NC, Oliveira M, Howell SJ, et al. Capivasertib in hormone receptor–positive advanced breast cancer. N Engl J Med. 2023;388(22):2058-2070. <b>8.</b> Clatot F, Perdrix A, Beaussire L, et al. Risk of early progression according to circulating <i>ESR1</i> mutation, CA-15.3 and cfDNA increases under first-line anti-aromatase treatment in metastatic breast cancer. Breast Cancer Res. 2020;22(1):56. 
+              <b>References: 1.</b> Dustin D, Gu G, Fuqua SAW. <i>ESR1</i> mutations in breast cancer. Cancer. 2019;125(21):3714-3728. <b>2.</b> Zhang K, Hong R, Xu F, et al. Clinical value of circulating <i>ESR1</i> mutations for patients with metastatic breast cancer: a meta-analysis. Cancer Manag Res. 2018;10:2573-2580. <b>3.</b> Brett JO, Spring LM, Bardia A, Wander SA. <i>ESR1</i> mutation as an emerging clinical biomarker in metastatic hormone receptor-positive breast cancer. Breast Cancer Res. 2021;23(1):85. <b>4.</b> Mankoo PK, Sukumar S, Karchin R. PIK3CA somatic mutations in breast cancer: mechanistic insights from Langevin dynamics simulations. Proteins. 2009;75(2):499-508. <b>5.</b> Casaubon JT, Kashyap S, Regan JP. BRCA1 and BRCA2 Mutations. In: StatPearls. Treasure Island (FL): StatPearls Publishing; 2023. <b>6.</b> Arthur LM, Turnbull AK, Renshaw L, et al. Changes in PIK3CA mutation status are not associated with recurrence, metastatic disease or progression in endocrine-treated breast cancer. Breast Cancer Res Treat. 2014;147(1):211-219. <b>7.</b> Turner NC, Oliveira M, Howell SJ, et al. Capivasertib in hormone receptor–positive advanced breast cancer. N Engl J Med. 2023;388(22):2058-2070. <b>8.</b> Clatot F, Perdrix A, Beaussire L, et al. Risk of early progression according to circulating <i>ESR1</i> mutation, CA-15.3 and cfDNA increases under first-line anti-aromatase treatment in metastatic breast cancer. Breast Cancer Res. 2020;22(1):56. 
             </p>
           </div>
         </section>
@@ -227,7 +236,7 @@
             <p id="p3-p1">Expert Perspectives in mBC</p>
             <div class="tuttorialWrapper" id="tutorials"></div>
             <div class="p3abbrevation">
-              <p><b>Abbreviations:</b> 1L, 1st Line; 2L, 2nd Line; CDK4/6i, cyclin-dependent kinase 4/6 inhibitor; ESR1, estrogen receptor 1; ESR1m, estrogen receptor 1 mutation; ET, endocrine therapy; mBC, metastatic breast cancer.</p>
+              <p><b>Abbreviations:</b> 1L, 1st Line; 2L, 2nd Line; CDK4/6i, cyclin-dependent kinase 4/6 inhibitor; <i>ESR1</i>, estrogen receptor 1; <i>ESR1</i>m, estrogen receptor 1 mutation; ET, endocrine therapy; mBC, metastatic breast cancer.</p>
             </div>
           </div>
         </section>
@@ -241,7 +250,7 @@
             <p id="videoTitle"></p>
             </div>
             <div class="p4abbrevation">
-              <p><b>Abbreviations:</b> 1L, 1st Line; 2L, 2nd Line; CDK4/6i, cyclin-dependent kinase 4/6 inhibitor; ESR1, estrogen receptor 1; ESR1m, estrogen receptor 1 mutation; ET, endocrine therapy; mBC, metastatic breast cancer.</p>
+              <p><b>Abbreviations:</b> 1L, 1st Line; 2L, 2nd Line; CDK4/6i, cyclin-dependent kinase 4/6 inhibitor; <i>ESR1</i>, estrogen receptor 1; <i>ESR1</i>m, estrogen receptor 1 mutation; ET, endocrine therapy; mBC, metastatic breast cancer.</p>
             </div>
 
           </div>
